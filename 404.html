@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Stackly Health</title>
+<meta name="description" content="That page could not be found.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="sec sec-ink" style="min-height:62vh;display:flex;align-items:center">
+  <div class="wrap center" style="max-width:560px">
+    <button class="brand" data-splash style="justify-content:center;margin:0 auto 22px" aria-label="Stackly Health — go to home">
+      <img src="logo-dark.webp" alt="Stackly Health">
+      <span class="brand-div" style="background:#38434D"></span>
+      <span class="brand-sub" style="color:#8FA1AE">Health</span>
+    </button>
+    <span class="dotlabel"><span class="dot dot-warn"></span>Page not found</span>
+    <h1>That page is not here.</h1>
+    <p class="lead center">The link may be out of date, or the page may have moved. Nothing is wrong with
+    your account and no data has been lost.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px">
+      <a class="btn btn-onDark" href="index.html">Go to home</a>
+      <a class="btn btn-outlineDark" href="contact.html">Report a broken link</a>
+    </div>
+  </div>
+</section><section class="sec"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Try these</span>
+    <h2>Where you were probably heading.</h2></div><div class="grid g4">
+      <a class="card rv rv-s" href="symptom-checker.html"><span class="dotlabel"><span class="dot"></span>Triage</span>
+        <div class="card-body"><h3>Symptom checker</h3><p>Four questions and a clear next step.</p></div></a>
+      <a class="card rv rv-s" href="medications.html" data-d="60"><span class="dotlabel"><span class="dot"></span>Medicines</span>
+        <div class="card-body"><h3>Medications</h3><p>Reminders, refills and interaction checking.</p></div></a>
+      <a class="card rv rv-s" href="records.html" data-d="120"><span class="dotlabel"><span class="dot"></span>Records</span>
+        <div class="card-body"><h3>Health records</h3><p>Reports read, charted and shareable.</p></div></a>
+      <a class="card rv rv-s" href="pricing.html" data-d="180"><span class="dotlabel"><span class="dot"></span>Plans</span>
+        <div class="card-body"><h3>Pricing</h3><p>Four plans from ₹0 to ₹4,900 a month.</p></div></a>
+    </div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

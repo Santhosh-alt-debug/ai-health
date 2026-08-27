@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symptom checker — Stackly Health</title>
+<meta name="description" content="A working demonstration of Stackly Health's triage flow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-media"><img src="hero-symptom.webp" alt="Robotic device positioned over a patient lying on white hospital linen"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="dotlabel"><span class="dot"></span>Symptom checker</span>
+      <h1>Four questions, then a clear next step.</h1>
+      <p class="lead">A working demonstration of the triage flow. It will not name a condition — it tells you how soon to act.</p>
+      
+      
+    </div>
+  </div>
+</section><section class="sec">
+  <div class="wrap">
+    <div class="grid g2" style="align-items:start">
+      <div class="tool rv rv-l" id="triage"></div>
+      <div class="rv rv-r">
+        <span class="dotlabel"><span class="dot dot-idle"></span>Reading the bands</span>
+        <h3>What each outcome means</h3>
+        <div class="panel" style="margin-bottom:12px"><span class="chip">Self-care</span>
+          <p style="margin:10px 0 0;color:var(--slate);font-size:.93rem">Rest and monitor. Come back if it changes.</p></div>
+        <div class="panel" style="margin-bottom:12px"><span class="chip chip-warn">This week</span>
+          <p style="margin:10px 0 0;color:var(--slate);font-size:.93rem">Book a consultation in the next few days.</p></div>
+        <div class="panel" style="margin-bottom:12px"><span class="chip chip-warn">Within 24 hours</span>
+          <p style="margin:10px 0 0;color:var(--slate);font-size:.93rem">See a doctor today. Do not wait for the weekend to pass.</p></div>
+        <div class="panel"><span class="chip chip-alert">Emergency</span>
+          <p style="margin:10px 0 0;color:var(--slate);font-size:.93rem">Call 108 now. Do not drive yourself.</p></div>
+      </div>
+    </div>
+    <div style="margin-top:28px"><div class="notice notice-alert"><strong>In an emergency, call 108.</strong>
+For chest pain, breathing difficulty, heavy bleeding, seizure, or sudden weakness on one side,
+call the national ambulance service on 108 or go to your nearest emergency department now.</div></div>
+    <div style="margin-top:14px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div>
+  </div>
+</section><section class="sec sec-mist"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Before you start</span>
+    <h2>Four things worth knowing.</h2></div><div class="defs"><div><h4>This demo covers four presentations</h4><p>Chest pain, fever, cough and headache. The live product covers 74, including abdominal pain, dizziness, rashes and injuries.</p></div><div><h4>It does not know your history</h4><p>Signed in, the tree weights your recorded readings and medicines before settling on a band. This demo cannot, so it errs cautious.</p></div><div><h4>Answer as if to a doctor</h4><p>Vague answers produce cautious bands. If you are unsure between two options, pick the more severe one — that is the safer error.</p></div><div><h4>It will not tell you what you have</h4><p>You will get an urgency band and the reason for it. If you want a name for it, that is a conversation with a clinician, not with software.</p></div></div><div class="grid g2 rv rv-u" style="margin-top:38px;align-items:start">
+      <div><h3>Coverage</h3><div class="spec"><div><span class="k">Presentations covered, live product</span><span class="v">74</span></div><div><span class="k">Presentations in this demo</span><span class="v">4</span></div><div><span class="k">Median questions per session</span><span class="v">4</span></div><div><span class="k">Languages</span><span class="v">Tamil, Hindi, English</span></div><div><span class="k">Runs offline</span><span class="v">Yes</span></div><div><span class="k">Under-12 pathway</span><span class="v">In closed testing</span></div></div></div>
+      <div>
+        <p class="pull">We tune toward over-referral on purpose. Sending someone to a doctor who did not
+        need one costs them an afternoon. The other error costs more than that.<cite>Dr Arun Krishnamoorthy · Chief Medical Officer</cite></p>
+        <a class="btn btn-ghost" href="how-it-works.html">How the tree decides</a>
+      </div>
+    </div></div></section><section class="sec"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot dot-alert"></span>Red flags</span>
+    <h2>Symptoms that always mean emergency.</h2></div><div class="grid g3">
+      <article class="card"><span class="dotlabel"><span class="dot dot-alert"></span>Cardiac</span>
+        <div class="card-body"><h3>Chest pain with radiation</h3>
+        <p>Pain spreading to the arm, jaw, neck or back, especially with sweating, nausea or breathlessness. Call 108.</p></div></article>
+      <article class="card"><span class="dotlabel"><span class="dot dot-alert"></span>Neurological</span>
+        <div class="card-body"><h3>Sudden one-sided weakness</h3>
+        <p>Face drooping, arm weakness or slurred speech that came on suddenly. Note the time it started and call 108.</p></div></article>
+      <article class="card"><span class="dotlabel"><span class="dot dot-alert"></span>Respiratory</span>
+        <div class="card-body"><h3>Breathlessness at rest</h3>
+        <p>Struggling to complete a sentence, or lips and fingertips turning blue. Do not wait to see if it settles.</p></div></article>
+      <article class="card"><span class="dotlabel"><span class="dot dot-alert"></span>Headache</span>
+        <div class="card-body"><h3>Sudden severe headache</h3>
+        <p>The worst of your life, reaching peak within a minute, with neck stiffness or vision change. Call 108.</p></div></article>
+      <article class="card"><span class="dotlabel"><span class="dot dot-alert"></span>Bleeding</span>
+        <div class="card-body"><h3>Bleeding that will not stop</h3>
+        <p>Continuing after ten minutes of firm pressure, or vomiting blood, or black tarry stools. Emergency department.</p></div></article>
+      <article class="card"><span class="dotlabel"><span class="dot dot-alert"></span>Obstetric</span>
+        <div class="card-body"><h3>Severe pain in pregnancy</h3>
+        <p>Any bleeding, severe abdominal pain, or reduced foetal movement. Go directly to your maternity unit.</p></div></article>
+    </div>
+    <div style="margin-top:30px"><div class="notice notice-alert"><strong>In an emergency, call 108.</strong>
+For chest pain, breathing difficulty, heavy bleeding, seizure, or sudden weakness on one side,
+call the national ambulance service on 108 or go to your nearest emergency department now.</div></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

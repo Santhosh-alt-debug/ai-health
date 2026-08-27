@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Records — Stackly Health</title>
+<meta name="description" content="Upload lab reports and scans; we read the values and chart them over time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-media"><img src="hero-records.webp" alt="Overhead view of a clinician reviewing an anatomical illustration on a tablet"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="dotlabel"><span class="dot"></span>Records</span>
+      <h1>Your reports, read and charted.</h1>
+      <p class="lead">Upload a lab PDF and we pull the values out, plot them against your history, and flag what is drifting.</p>
+      
+      
+    </div>
+  </div>
+</section><section class="sec">
+  <div class="wrap">
+    <span class="dotlabel rv rv-l"><span class="dot"></span>Latest panel</span>
+    <h2 class="rv rv-l">A blood panel after we have read it.</h2>
+    <div class="tbl-wrap rv rv-u" style="margin:22px 0 30px">
+      <table><thead><tr><th>Test</th><th>Result</th><th>Reference</th><th>Status</th><th>Date</th></tr></thead>
+      <tbody><tr><td data-l="Test"><strong>HbA1c</strong></td><td data-l="Result">6.8 %</td>
+      <td data-l="Reference">5.7 – 6.4</td><td data-l="Status"><span class="chip chip-warn">Above range</span></td>
+      <td data-l="Date">12 Aug 2026</td></tr><tr><td data-l="Test"><strong>Fasting glucose</strong></td><td data-l="Result">112 mg/dL</td>
+      <td data-l="Reference">70 – 100</td><td data-l="Status"><span class="chip chip-warn">Above range</span></td>
+      <td data-l="Date">12 Aug 2026</td></tr><tr><td data-l="Test"><strong>Haemoglobin</strong></td><td data-l="Result">13.9 g/dL</td>
+      <td data-l="Reference">13.0 – 17.0</td><td data-l="Status"><span class="chip chip">Normal</span></td>
+      <td data-l="Date">12 Aug 2026</td></tr><tr><td data-l="Test"><strong>Serum creatinine</strong></td><td data-l="Result">0.9 mg/dL</td>
+      <td data-l="Reference">0.7 – 1.3</td><td data-l="Status"><span class="chip chip">Normal</span></td>
+      <td data-l="Date">12 Aug 2026</td></tr><tr><td data-l="Test"><strong>LDL cholesterol</strong></td><td data-l="Result">162 mg/dL</td>
+      <td data-l="Reference">below 100</td><td data-l="Status"><span class="chip chip-alert">High</span></td>
+      <td data-l="Date">04 Jun 2026</td></tr><tr><td data-l="Test"><strong>TSH</strong></td><td data-l="Result">2.4 mIU/L</td>
+      <td data-l="Reference">0.4 – 4.0</td><td data-l="Status"><span class="chip chip">Normal</span></td>
+      <td data-l="Date">04 Jun 2026</td></tr></tbody></table>
+    </div>
+    <div class="grid g2">
+      <div class="media ratio-4x3 rv rv-l"><img src="band-scan.webp" alt="Tablet displaying a grid of CT head slices resting on a hospital bed"></div>
+      <div class="rv rv-r">
+        <span class="dotlabel"><span class="dot"></span>Imaging</span>
+        <h3>Scans and discharge summaries too</h3>
+        <p style="color:var(--slate)">Upload the PDF from the radiology desk and we keep it alongside your
+        bloods. The report text is summarised into plain language, with every clinical term kept in the
+        original so nothing is lost in translation.</p>
+        <ul class="tick">
+          <li>PDF, JPEG and DICOM accepted</li>
+          <li>Plain-language summary beside the original wording</li>
+          <li>Shareable link that expires after 72 hours</li>
+        </ul>
+        <button class="save" type="button" aria-pressed="false"><span class="dot"></span><span class="save-t">Save</span></button>
+      </div>
+    </div>
+    <div style="margin-top:30px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div>
+  </div>
+</section><section class="sec sec-mist"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>What we can read</span>
+    <h2>Formats and labs we handle.</h2><p class="lead">Report layouts vary by lab. We have templates for the chains people actually use, and a fallback that handles the rest.</p></div><div class="grid g2" style="align-items:start">
+      <div class="rv rv-l"><h3>Handling</h3><div class="spec"><div><span class="k">Formats accepted</span><span class="v">PDF, JPEG, PNG, DICOM</span></div><div><span class="k">Maximum file size</span><span class="v">40 MB</span></div><div><span class="k">Templated lab chains</span><span class="v">26</span></div><div><span class="k">Values extracted per panel</span><span class="v">Up to 84</span></div><div><span class="k">Median processing time</span><span class="v">22 seconds</span></div><div><span class="k">Manual review if extraction fails</span><span class="v">Within 24 hours</span></div><div><span class="k">Storage location</span><span class="v">Mumbai and Chennai</span></div><div><span class="k">Share link expiry</span><span class="v">72 hours, revocable</span></div></div></div>
+      <div class="rv rv-r"><div class="rail"><div class="rail-item">
+      <span class="rail-t">Step</span><h4>Upload</h4><p>Photograph the printout or upload the PDF the lab emailed you. Both work; the PDF extracts more reliably.</p></div><div class="rail-item">
+      <span class="rail-t">Step</span><h4>Extraction</h4><p>We identify the lab from the layout, pull the values and reference ranges, and keep the original file untouched.</p></div><div class="rail-item">
+      <span class="rail-t">Step</span><h4>Charting</h4><p>Each value is plotted against your own previous results. Drift is visible before any single reading crosses a threshold.</p></div><div class="rail-item">
+      <span class="rail-t">Step</span><h4>Plain language</h4><p>A summary in ordinary words sits beside the original clinical wording. Neither replaces the other.</p></div><div class="rail-item">
+      <span class="rail-t">Step</span><h4>Sharing</h4><p>Generate a link for a doctor that expires after 72 hours, or export the whole record as a single archive.</p></div></div></div>
+    </div></div></section><section class="sec"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Reading your own results</span>
+    <h2>Four things worth understanding.</h2><p class="lead">People read their own reports now, whether or not the system intends it. Here is the context that usually gets left out.</p></div><div class="defs"><div><h4>A reference range is not a verdict</h4><p>It is the middle 95% of a healthy population. Being slightly outside it is common and often means nothing on its own.</p></div><div><h4>A single reading is weak evidence</h4><p>Values move with hydration, time of day, recent food and stress. A trend across three results says far more than one.</p></div><div><h4>Ranges differ between labs</h4><p>The same result can be flagged high at one lab and normal at another, because their equipment and populations differ. We show the range printed on your report.</p></div><div><h4>Out of range does not mean urgent</h4><p>An LDL of 162 needs a conversation in the next few weeks, not tonight. Where a value genuinely is urgent, we say so explicitly.</p></div></div><div style="margin-top:34px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

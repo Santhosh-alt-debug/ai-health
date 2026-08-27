@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works — Stackly Health</title>
+<meta name="description" content="The four stages behind Stackly Health's triage, explained plainly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-media"><img src="hero-vitals.webp" alt="Patient monitor screen showing heart rate 63, SpO2 99 and blood pressure 90 over 53"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="dotlabel"><span class="dot"></span>How it works</span>
+      <h1>The technology, without the marketing.</h1>
+      <p class="lead">Four stages sit between your first answer and the guidance you get. Here is what happens at each, and what we deliberately do not do.</p>
+      
+      
+    </div>
+  </div>
+</section><section class="sec"><div class="wrap"><div class="grid g2"><article class="card rv rv-u" data-d="0">
+      <span class="dotlabel"><span class="dot"></span>Intake</span>
+      <div class="card-body"><h3>You answer in your own words</h3><p>The assistant accepts free text in Tamil, Hindi or English and maps it onto a structured symptom set. Nothing is discarded — anything it cannot map is kept verbatim and shown to a clinician on escalation.</p></div>
+    </article><article class="card rv rv-u" data-d="70">
+      <span class="dotlabel"><span class="dot"></span>Rules</span>
+      <div class="card-body"><h3>An explicit decision tree runs</h3><p>Not a language model guessing. A written ruleset, versioned in Git, with a named physician owner per branch. It runs on your device, which is why triage works without a signal.</p></div>
+    </article><article class="card rv rv-u" data-d="140">
+      <span class="dotlabel"><span class="dot"></span>Weighting</span>
+      <div class="card-body"><h3>Your own history adjusts the result</h3><p>A blood pressure of 140/90 means something different for someone whose baseline is 118/76. The tree reads your recorded history before it settles on an urgency band.</p></div>
+    </article><article class="card rv rv-u" data-d="210">
+      <span class="dotlabel"><span class="dot"></span>Output</span>
+      <div class="card-body"><h3>You get a band, not a diagnosis</h3><p>Four possible outcomes: self-care, book this week, see someone in 24 hours, or call 108. The assistant never names a condition, because naming one invites you to treat it.</p></div>
+    </article></div><div style="margin-top:30px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div></div></section>
+
+<section class="sec sec-ink">
+  <div class="wrap split">
+    <div class="split-copy rv rv-l">
+      <span class="dotlabel"><span class="dot"></span>The model</span>
+      <h2>Where a language model is and is not used.</h2>
+      <p class="lead">We use one for a single job: turning what you typed into structured symptoms. It never
+      decides urgency. That decision belongs to the rules, because rules can be audited and corrected.</p>
+      <ul class="tick">
+        <li>Language model: free text to structured symptoms only</li>
+        <li>Decision tree: every urgency judgement, on-device</li>
+        <li>Physician: every red-flag escalation, within four hours</li>
+        <li>No model output reaches you without passing the rules first</li>
+      </ul>
+    </div>
+    <div class="media ratio-4x3 rv rv-r">
+      <img src="band-model.webp" alt="Dark blue robotic hand raising one finger against a plain blue background">
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="center" style="max-width:560px;margin-bottom:30px">
+      <span class="dotlabel"><span class="dot"></span>Dosing tool</span>
+      <h2>Weight-based dose calculator.</h2>
+      <p class="lead center">Illustrative only. Always follow the dose printed on your prescription.</p>
+    </div>
+    <div class="grid g2" style="align-items:center">
+      <div class="tool rv rv-l">
+        <div class="field" style="margin-bottom:18px">
+          <label for="doseW">Body weight — <span id="doseWv">62 kg</span></label>
+          <input type="range" id="doseW" min="3" max="140" value="62">
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label for="doseS">Prescribed strength — <span id="doseSv">10 mg/kg</span></label>
+          <input type="range" id="doseS" min="1" max="30" value="10">
+        </div>
+      </div>
+      <div class="readout rv rv-r">
+        <span>Single dose</span>
+        <b><span id="doseOut">620</span> mg</b>
+        <span id="doseDay" style="color:#fff;letter-spacing:0;text-transform:none;font-family:var(--body);font-size:.95rem">1860 mg over 3 doses</span>
+      </div>
+    </div>
+    <div style="margin-top:26px"><div class="notice notice-alert"><strong>In an emergency, call 108.</strong>
+For chest pain, breathing difficulty, heavy bleeding, seizure, or sudden weakness on one side,
+call the national ambulance service on 108 or go to your nearest emergency department now.</div></div>
+  </div>
+</section><section class="sec sec-mist"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Worked example</span>
+    <h2>One session, start to finish.</h2><p class="lead">A real shape of session, with the details changed. This is what the four stages actually produce.</p></div><div class="grid g2" style="align-items:start">
+      <div class="rv rv-l"><div class="rail"><div class="rail-item">
+      <span class="rail-t">00:00</span><h4>The user types in Tamil</h4><p>“Two days fever, body pain, no appetite. Took paracetamol yesterday night.” Free text, no structure, mixed detail.</p></div><div class="rail-item">
+      <span class="rail-t">00:04</span><h4>Intake maps it to symptoms</h4><p>Fever, duration 2 days. Myalgia. Appetite loss. Self-medicated paracetamol, last dose approximately 22:00 yesterday. Nothing discarded.</p></div><div class="rail-item">
+      <span class="rail-t">00:09</span><h4>The tree asks two more questions</h4><p>Highest temperature recorded, and whether there is rash or bleeding. The user answers 38.4°C and no.</p></div><div class="rail-item">
+      <span class="rail-t">00:31</span><h4>History is weighted in</h4><p>The account shows a fasting glucose of 112 last month and metformin twice daily. Diabetes raises the threshold for a fever of this duration.</p></div><div class="rail-item">
+      <span class="rail-t">00:44</span><h4>Band returned: see a doctor within 24 hours</h4><p>Not self-care, which is what the same answers would return for a user with no diabetes on record. The reason is shown to the user in plain language.</p></div></div></div>
+      <div class="rv rv-r">
+        <h3>Session characteristics</h3><div class="spec"><div><span class="k">Session length</span><span class="v">1 min 48 s median</span></div><div><span class="k">Questions asked</span><span class="v">3 to 6, adaptive</span></div><div><span class="k">Runs on device</span><span class="v">Yes, entire tree</span></div><div><span class="k">Sent to our servers</span><span class="v">Only on escalation or sync</span></div><div><span class="k">Condition named to user</span><span class="v">Never</span></div><div><span class="k">Reason shown to user</span><span class="v">Always</span></div></div>
+        <p class="pull">The same five answers give two different bands depending on what is already in
+        the record. That is the whole point of weighting, and it is why triage without history is
+        guesswork.<cite>Dr Nandhini Raghavan · Head of Clinical Safety</cite></p>
+      </div>
+    </div></div></section><section class="sec"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Terms</span>
+    <h2>The vocabulary, defined.</h2><p class="lead">Words that get used loosely in health software. Here is what each one means when we use it.</p></div><div class="defs"><div><h4>Triage</h4><p>Sorting by urgency, not by diagnosis. Deciding who needs to be seen first, not what is wrong with them.</p></div><div><h4>Urgency band</h4><p>One of four outcomes: self-care, this week, within 24 hours, emergency. The only thing our assistant outputs.</p></div><div><h4>False negative</h4><p>We said rest; they needed care. The failure mode that causes harm, and the number we publish quarterly.</p></div><div><h4>False positive</h4><p>We said see someone; they were fine. Costly and annoying, but not dangerous. We tune toward this side deliberately.</p></div><div><h4>Escalation</h4><p>A red-flag result referred to a registered physician for written review, within four hours on Care and Family plans.</p></div><div><h4>Baseline</h4><p>Your own recorded history for a given reading. A value is judged against this before it is judged against a population range.</p></div><div><h4>Ruleset</h4><p>The versioned decision tree. Every branch has a named clinical owner and a review date.</p></div><div><h4>Adherence</h4><p>The proportion of scheduled doses marked taken within the acceptable window. Shown as a monthly percentage.</p></div></div><div style="margin-top:38px"><div class="ctaband rv rv-s">
+    <div><span class="dotlabel"><span class="dot"></span>Next step</span><h2>See the ruleset for yourself.</h2><p>Any registered clinician can request the full decision tree, including the branches still in review. We send it as a readable document, not an API.</p></div>
+    <div class="ctaband-act">
+      <a class="btn btn-onDark" href="contact.html">Request the ruleset</a>
+      <a class="btn btn-outlineDark" href="security.html">Read the security policy</a>
+    </div>
+  </div></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

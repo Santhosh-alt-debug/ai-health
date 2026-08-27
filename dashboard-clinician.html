@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinician dashboard — Stackly Health</title>
+<meta name="description" content="Patient queue, escalations and active cases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <div class="hdr-act" style="margin-left:auto">
+      <span class="role-pill" id="rolePill">Patient</span>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-ghost" href="signin.html" id="logout">Log out</a>
+    </div>
+  </div>
+</header>
+<main>
+<div class="dash">
+  <nav class="side" aria-label="Dashboard">
+  <a class="on" href="dashboard-clinician.html">Overview</a>
+  <a href="dash-queue.html">Patient queue</a>
+  <a href="dash-cases.html">Active cases</a>
+  <a href="dash-escalations.html">Escalations</a>
+  <a href="dash-notes.html">Notes</a>
+  <a href="dash-team.html">My team</a>
+  <a href="dash-reports.html">Reports</a>
+  <a href="dash-settings.html">Settings</a>
+</nav>
+  <div class="dash-main">
+    <div class="welcome">
+      <span class="dotlabel"><span class="dot"></span>Clinician overview</span>
+      <h1>Good day, Dr <span id="who">there</span>.</h1>
+      <p>One emergency escalation this morning and six patients in your queue.</p>
+    </div>
+
+    <div class="grid g4" style="margin-bottom:26px">
+      <div class="panel"><span class="dotlabel"><span class="dot dot-alert"></span>Escalations</span><div class="metric">1<small>open now</small></div></div>
+      <div class="panel"><span class="dotlabel"><span class="dot"></span>In queue</span><div class="metric">6<small>patients</small></div></div>
+      <div class="panel"><span class="dotlabel"><span class="dot"></span>Reviewed today</span><div class="metric">14<small>cases</small></div></div>
+      <div class="panel"><span class="dotlabel"><span class="dot dot-idle"></span>Median response</span><div class="metric">37<small>minutes</small></div></div>
+    </div>
+
+    <div class="panel" style="margin-bottom:26px">
+      <span class="dotlabel"><span class="dot"></span>Volume</span>
+      <h3>Cases reviewed, last six months</h3>
+      <div class="chart" id="chart">
+        <div class="bar-col"><div class="bar" data-h="44"></div><span class="bar-l">Mar</span></div>
+        <div class="bar-col"><div class="bar" data-h="58"></div><span class="bar-l">Apr</span></div>
+        <div class="bar-col"><div class="bar" data-h="52"></div><span class="bar-l">May</span></div>
+        <div class="bar-col"><div class="bar" data-h="74"></div><span class="bar-l">Jun</span></div>
+        <div class="bar-col"><div class="bar" data-h="88"></div><span class="bar-l">Jul</span></div>
+        <div class="bar-col"><div class="bar" data-h="96"></div><span class="bar-l">Aug</span></div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:26px">
+      <span class="dotlabel"><span class="dot"></span>Patient queue</span>
+      <h3>Waiting for review</h3>
+      <div class="tbl-wrap" style="border:0">
+        <table><thead><tr><th>Patient</th><th>Details</th><th>Presenting</th><th>Band</th></tr></thead>
+        <tbody><tr><td data-l="Patient"><strong>Lakshmi N.</strong></td><td data-l="Details">F, 68</td>
+      <td data-l="Presenting">Chest tightness, 2 days</td><td data-l="Band"><span class="chip chip-alert">Emergency</span></td></tr><tr><td data-l="Patient"><strong>Rajesh K.</strong></td><td data-l="Details">M, 54</td>
+      <td data-l="Presenting">Fever, day 5</td><td data-l="Band"><span class="chip chip-warn">Within 24h</span></td></tr><tr><td data-l="Patient"><strong>Divya S.</strong></td><td data-l="Details">F, 31</td>
+      <td data-l="Presenting">Persistent cough, 4 weeks</td><td data-l="Band"><span class="chip chip-warn">Within 24h</span></td></tr><tr><td data-l="Patient"><strong>Mohan R.</strong></td><td data-l="Details">M, 45</td>
+      <td data-l="Presenting">Medication review</td><td data-l="Band"><span class="chip chip">This week</span></td></tr><tr><td data-l="Patient"><strong>Ayesha B.</strong></td><td data-l="Details">F, 27</td>
+      <td data-l="Presenting">Headache, recurring</td><td data-l="Band"><span class="chip chip">This week</span></td></tr><tr><td data-l="Patient"><strong>Suresh V.</strong></td><td data-l="Details">M, 72</td>
+      <td data-l="Presenting">Adherence dropped to 61%</td><td data-l="Band"><span class="chip chip-idle">Routine</span></td></tr></tbody></table>
+      </div>
+    </div>
+
+    <span class="dotlabel"><span class="dot"></span>Active cases</span>
+    <h3>Open right now</h3>
+    <div class="grid g3" style="margin:16px 0 26px"><article class="card">
+      <span class="dotlabel"><span class="dot dot-alert"></span>Case 4471</span>
+      <div class="card-body"><h3>Lakshmi N. — escalated 09:12</h3><p>Triage returned emergency on chest tightness with radiation to the jaw. Ambulance confirmed dispatched. Awaiting hospital confirmation from Salem GH.</p></div>
+      <button class="save" type="button" aria-pressed="false"><span class="dot"></span><span class="save-t">Save</span></button>
+    </article><article class="card">
+      <span class="dotlabel"><span class="dot dot-warn"></span>Case 4468</span>
+      <div class="card-body"><h3>Rajesh K. — day 5 fever</h3><p>Temperature 38.9°C sustained. Platelet count requested; dengue screen pending from Salem Diagnostics. Review at 16:00.</p></div>
+      <button class="save" type="button" aria-pressed="false"><span class="dot"></span><span class="save-t">Save</span></button>
+    </article><article class="card">
+      <span class="dotlabel"><span class="dot dot-warn"></span>Case 4459</span>
+      <div class="card-body"><h3>Divya S. — chronic cough</h3><p>Four weeks, non-productive, no haemoptysis or weight loss. Chest X-ray ordered as precaution. Low suspicion.</p></div>
+      <button class="save" type="button" aria-pressed="false"><span class="dot"></span><span class="save-t">Save</span></button>
+    </article></div>
+
+    <div class="panel" style="margin-bottom:26px">
+      <span class="dotlabel"><span class="dot"></span>Team</span>
+      <h3>On shift today</h3>
+      <div class="grid g4" style="margin-top:14px">
+        <div><strong>Dr N. Raghavan</strong><br><span style="color:var(--slate);font-size:.87rem">Clinical safety</span></div>
+        <div><strong>Sr M. Balasubramanian</strong><br><span style="color:var(--slate);font-size:.87rem">Lead nurse</span></div>
+        <div><strong>Dr S. Anand</strong><br><span style="color:var(--slate);font-size:.87rem">Radiology</span></div>
+        <div><strong>Dr P. Venkatesh</strong><br><span style="color:var(--slate);font-size:.87rem">Paediatrics</span></div>
+      </div>
+    </div>
+
+    <form class="panel" data-form="note" novalidate>
+      <span class="dotlabel"><span class="dot"></span>Clinical note</span>
+      <h3>Add a note to a case</h3>
+      <p class="helper">Notes are timestamped and appear in the patient's audit log.</p>
+      <div class="pair">
+        <div class="field">
+          <label for="nPatient">Patient first name</label>
+          <input class="inp" id="nPatient" name="firstName" type="text" data-v="name" data-label="Patient name">
+        </div>
+        <div class="field">
+          <label for="nType">Note type</label>
+          <select class="inp" id="nType" name="type" data-v="select">
+            <option value="">Choose an option</option>
+            <option value="review">Case review</option>
+            <option value="med">Medication change</option>
+            <option value="referral">Referral</option>
+            <option value="discharge">Discharge</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="nBody">Note</label>
+        <textarea class="inp" id="nBody" name="note" data-v="text" data-label="Note"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Save note</button>
+    </form>
+
+    <div style="margin-top:26px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div>
+  </div>
+</div>
+</main>
+<footer class="ftr" style="padding:34px 0 22px">
+  <div class="wrap ftr-btm" style="margin-top:0;border-top:0;padding-top:0">
+    <span>&copy; 2026 Stackly Technologies Pvt Ltd. Not a substitute for professional medical advice.</span>
+    <nav>
+      <a href="privacy-policy.html">Privacy policy</a>
+      <a href="terms-conditions.html">Terms &amp; conditions</a>
+    </nav>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Stackly Health</title>
+<meta name="description" content="Stackly Health is built in Salem by a clinical team that audits every triage rule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-media"><img src="band-corridor.webp" alt="Empty clinic corridor in soft grey, black and white"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="dotlabel"><span class="dot"></span>About us</span>
+      <h1>A small clinical team, and the software they audit.</h1>
+      <p class="lead">Stackly Health is built in Salem by Stackly Technologies. Every triage rule in the product was written or signed off by a registered physician on our staff.</p>
+      
+      
+    </div>
+  </div>
+</section><section class="sec">
+  <div class="wrap split">
+    <div class="split-copy rv rv-l">
+      <span class="dotlabel"><span class="dot"></span>The clinical approach</span>
+      <h2>Rules a doctor can read, not a black box.</h2>
+      <p>Our triage runs on an explicit decision tree, reviewed monthly by Dr Arun Krishnamoorthy and
+      Dr Nandhini Raghavan. Any clinician can request the full ruleset and see exactly why the assistant
+      gave the answer it gave.</p>
+      <p>We made that choice deliberately. A model that cannot explain itself is impossible to correct
+      when it is wrong, and in triage being wrong has a cost measured in hours of delay.</p>
+      <ul class="tick">
+        <li>Every rule carries a named clinical owner</li>
+        <li>Flagged cases reviewed within five working days</li>
+        <li>Corrections published openly in the monthly digest</li>
+        <li>No rule ships without two-physician sign-off</li>
+      </ul>
+      <a class="btn btn-primary" href="care-team.html">Meet the care team</a>
+    </div>
+    <div class="media ratio-4x3 rv rv-r">
+      <img src="band-surgical.webp" alt="Gloved hand reaching across a surgical instrument tray on teal drapes">
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-mist">
+  <div class="wrap">
+    <div class="grid g4">
+      <div class="panel rv rv-u"><div class="metric">2023<small>Founded</small></div><p style="color:var(--slate);font-size:.92rem;margin:8px 0 0">Started as an internal tool for a Salem clinic chain.</p></div>
+      <div class="panel rv rv-u" data-d="60"><div class="metric">48,200<small>Users</small></div><p style="color:var(--slate);font-size:.92rem;margin:8px 0 0">Across 11 states, with the largest base in Tamil Nadu.</p></div>
+      <div class="panel rv rv-u" data-d="120"><div class="metric">19<small>Clinicians</small></div><p style="color:var(--slate);font-size:.92rem;margin:8px 0 0">Physicians and nurses on staff or on review contract.</p></div>
+      <div class="panel rv rv-u" data-d="180"><div class="metric">3<small>Languages</small></div><p style="color:var(--slate);font-size:.92rem;margin:8px 0 0">Tamil, Hindi and English, fully supported end to end.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap split">
+    <div class="media ratio-4x3 rv rv-l">
+      <img src="band-lab.webp" alt="Two researchers in white coats and safety glasses working beside a robotic arm">
+    </div>
+    <div class="split-copy rv rv-r">
+      <span class="dotlabel"><span class="dot"></span>Research</span>
+      <h2>What we are still working on.</h2>
+      <p>Our current research effort is weight-based paediatric dosing and the separate triage path for
+      children under twelve, led by Dr Priya Venkatesh. Adult rules do not transfer safely to children,
+      and we would rather ship the paediatric path late than ship it wrong.</p>
+      <p>We also publish our false-negative rate each quarter. It is the number that matters most in triage
+      and the one most products decline to give.</p>
+      <a class="btn btn-ghost" href="security.html">Read the security and privacy policy</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-tight"><div class="wrap"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div></section><section class="sec sec-mist"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>History</span>
+    <h2>How it started, and what we got wrong first.</h2></div><div class="grid g2" style="align-items:start">
+      <div class="rv rv-l"><div class="rail"><div class="rail-item">
+      <span class="rail-t">2023</span><h4>An internal tool for one clinic chain</h4><p>Three clinics in Salem needed a way to stop patients arriving with a plastic bag of strips and no idea what any of them were. The first version did nothing but list medicines.</p></div><div class="rail-item">
+      <span class="rail-t">Early 2024</span><h4>We added triage, and got it wrong</h4><p>The first triage build used a language model end to end. It was fluent and it was occasionally confidently wrong about urgency, which in triage is the only failure that matters.</p></div><div class="rail-item">
+      <span class="rail-t">Late 2024</span><h4>Rebuilt on an explicit ruleset</h4><p>We threw that away and rebuilt on a written decision tree with named clinical owners. Slower to extend, auditable when wrong. That is the architecture today.</p></div><div class="rail-item">
+      <span class="rail-t">2025</span><h4>Tamil and Hindi across the whole product</h4><p>Not just the interface — the triage questions, the medicine names and the guidance text, reviewed by clinicians who practise in those languages.</p></div><div class="rail-item">
+      <span class="rail-t">2026</span><h4>Paediatrics, carefully</h4><p>Under-twelve triage is in closed testing with Dr Priya Venkatesh. Adult rules do not transfer safely to children and we would rather ship it late.</p></div></div></div>
+      <div class="rv rv-r">
+        <p class="pull">We shipped a language model making triage calls for four months. Nobody came
+        to harm, and we were lucky. The rebuild cost us a year and it was not optional.<cite>Founding team, 2024 retrospective</cite></p>
+        <h3>Company facts</h3><div class="spec"><div><span class="k">Registered</span><span class="v">Stackly Technologies Pvt Ltd</span></div><div><span class="k">Incorporated</span><span class="v">Salem, Tamil Nadu, 2023</span></div><div><span class="k">Clinical staff</span><span class="v">19 physicians and nurses</span></div><div><span class="k">Engineering</span><span class="v">24, based in Bengaluru</span></div><div><span class="k">Funding</span><span class="v">Revenue and one seed round</span></div><div><span class="k">Ruleset reviews</span><span class="v">Monthly, two-physician sign-off</span></div></div>
+      </div>
+    </div></div></section><section class="sec"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Principles</span>
+    <h2>Four commitments we have written into the product.</h2><p class="lead">These are not values on a wall. Each one is a constraint that has cost us a feature we wanted to ship.</p></div><div class="defs"><div><h4>The assistant never names a condition</h4><p>It gives an urgency band and nothing more. Naming a condition invites self-treatment, and a name from software carries more authority than it has earned.</p></div><div><h4>Every rule has a named owner</h4><p>Not a team, a person. When a rule is wrong, there is someone whose job it is to correct it and whose name is on the correction.</p></div><div><h4>We publish the false-negative rate</h4><p>Quarterly, whether it improved or not. It is the number that measures the harm we could do and the one most products decline to give.</p></div><div><h4>Escalation always points at a human</h4><p>No red-flag result ends with advice. It ends with a phone number, an ambulance, or a named physician who has four hours to respond.</p></div><div><h4>Data is never sold, in any form</h4><p>Not aggregated, not anonymised, not to insurers. Changing this would require per-record, per-purpose consent from every user we have.</p></div><div><h4>Deletion is real deletion</h4><p>Thirty days, backups included, with written confirmation. We do not keep a shadow copy for analytics.</p></div></div><div style="margin-top:34px"><div class="notice notice-alert"><strong>In an emergency, call 108.</strong>
+For chest pain, breathing difficulty, heavy bleeding, seizure, or sudden weakness on one side,
+call the national ambulance service on 108 or go to your nearest emergency department now.</div></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security — Stackly Health</title>
+<meta name="description" content="How Stackly Health stores, protects and deletes health data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-media"><img src="hero-security.webp" alt="Woman passing a red flower to a robotic gripper arm"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="dotlabel"><span class="dot"></span>Security</span>
+      <h1>What we hold, where it sits, and who can see it.</h1>
+      <p class="lead">Health data is the most sensitive category there is. This page states our handling in specifics rather than assurances.</p>
+      
+      
+    </div>
+  </div>
+</section><section class="sec"><div class="wrap">
+    <div class="grid g3"><article class="card rv rv-s" data-d="0">
+      <span class="dotlabel"><span class="dot "></span>Storage</span>
+      <div class="card-body"><h3>Data stays in India</h3><p>All records sit on servers in Mumbai and Chennai, encrypted at rest with AES-256. No health data is transferred outside the country, including for processing or backup.</p></div>
+      
+    </article><article class="card rv rv-s" data-d="60">
+      <span class="dotlabel"><span class="dot "></span>Transit</span>
+      <div class="card-body"><h3>TLS 1.3 end to end</h3><p>Every connection between the app and our servers uses TLS 1.3 with certificate pinning. Older protocol versions are refused rather than downgraded.</p></div>
+      
+    </article><article class="card rv rv-s" data-d="120">
+      <span class="dotlabel"><span class="dot "></span>Access</span>
+      <div class="card-body"><h3>Named access only</h3><p>Nine staff can reach production health records. Every read is logged with the record, the person and the reason. You can request your own access log at any time.</p></div>
+      
+    </article><article class="card rv rv-s" data-d="0">
+      <span class="dotlabel"><span class="dot "></span>Compliance</span>
+      <div class="card-body"><h3>DPDP Act 2023 aligned</h3><p>We operate to the Digital Personal Data Protection Act 2023 and the ABDM health data management policy. Our data protection officer is contactable directly.</p></div>
+      
+    </article><article class="card rv rv-s" data-d="60">
+      <span class="dotlabel"><span class="dot "></span>Retention</span>
+      <div class="card-body"><h3>Deleted means deleted</h3><p>Ask us to erase your account and every record is removed within 30 days, backups included. We send written confirmation when it completes.</p></div>
+      
+    </article><article class="card rv rv-s" data-d="120">
+      <span class="dotlabel"><span class="dot "></span>Selling</span>
+      <div class="card-body"><h3>We do not sell data</h3><p>Not to insurers, not to pharmaceutical companies, not to advertisers. This is written into our terms, so changing it would require your explicit per-purpose consent.</p></div>
+      
+    </article></div>
+    <div style="margin-top:30px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div>
+  </div></section>
+
+<section class="sec sec-ink">
+  <div class="wrap">
+    <div class="center" style="max-width:600px;margin-bottom:30px">
+      <span class="dotlabel"><span class="dot"></span>Reporting</span>
+      <h2>Found a vulnerability?</h2>
+      <p class="lead center">Write to our security team and you will get a human reply within one working
+      day. We do not pursue researchers who disclose responsibly.</p>
+      <a class="btn btn-onDark" href="contact.html" style="margin-top:14px">Contact the team</a>
+    </div>
+  </div>
+</section><section class="sec sec-mist"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Technical detail</span>
+    <h2>For the people who will actually check.</h2></div><div class="grid g2" style="align-items:start">
+      <div class="rv rv-l"><h3>Specification</h3><div class="spec"><div><span class="k">Encryption at rest</span><span class="v">AES-256</span></div><div><span class="k">Encryption in transit</span><span class="v">TLS 1.3, certificate pinned</span></div><div><span class="k">Older TLS versions</span><span class="v">Refused, not downgraded</span></div><div><span class="k">Primary data centre</span><span class="v">Mumbai</span></div><div><span class="k">Secondary</span><span class="v">Chennai</span></div><div><span class="k">Cross-border transfer</span><span class="v">None</span></div><div><span class="k">Staff with production access</span><span class="v">9, all named</span></div><div><span class="k">Access logging</span><span class="v">Every read, with reason</span></div><div><span class="k">Backup retention</span><span class="v">35 days, encrypted</span></div><div><span class="k">Penetration testing</span><span class="v">Twice yearly, external</span></div><div><span class="k">Deletion completion</span><span class="v">Within 30 days</span></div><div><span class="k">Deletion confirmation</span><span class="v">Written, to the account email</span></div></div></div>
+      <div class="rv rv-r">
+        <div class="rail"><div class="rail-item">
+      <span class="rail-t">Your rights</span><h4>Access</h4><p>Request everything we hold as a single archive. Delivered within 7 days at no charge.</p></div><div class="rail-item">
+      <span class="rail-t">Your rights</span><h4>Correction</h4><p>Any record you did not create yourself can be challenged and corrected.</p></div><div class="rail-item">
+      <span class="rail-t">Your rights</span><h4>Erasure</h4><p>Delete the account outright. Thirty days, backups included, written confirmation.</p></div><div class="rail-item">
+      <span class="rail-t">Your rights</span><h4>Portability</h4><p>The archive is machine-readable, so another provider can ingest it without our cooperation.</p></div><div class="rail-item">
+      <span class="rail-t">Your rights</span><h4>Withdrawal of consent</h4><p>Per purpose, not all or nothing. Withdrawing analytics consent does not disable the product.</p></div><div class="rail-item">
+      <span class="rail-t">Your rights</span><h4>Complaint</h4><p>To our data protection officer, and beyond that to the Data Protection Board of India.</p></div></div>
+      </div>
+    </div></div></section><section class="sec"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Compliance</span>
+    <h2>What we operate under.</h2></div><div class="defs"><div><h4>Digital Personal Data Protection Act 2023</h4><p>Health data is sensitive personal data under the Act. We operate to its consent, purpose limitation and erasure requirements.</p></div><div><h4>ABDM health data management policy</h4><p>We follow the Ayushman Bharat Digital Mission policy for health record handling, including consent artefacts and audit trails.</p></div><div><h4>Named data protection officer</h4><p>Contactable directly rather than through a support queue. Response within one working day.</p></div><div><h4>Annual third-party audit</h4><p>An external firm reviews access controls, encryption and deletion. The summary is available to Clinic-plan customers on request.</p></div><div><h4>Breach notification</h4><p>Affected users and the Board notified within 72 hours of confirmation. We commit to this in the terms, not just in policy.</p></div><div><h4>Sub-processors listed publicly</h4><p>Every vendor with any access to infrastructure is named, with what they can reach. Changes are announced 30 days ahead.</p></div></div><div style="margin-top:34px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

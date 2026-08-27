@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in — Stackly Health</title>
+<meta name="description" content="Sign in to Stackly Health as a patient or clinician.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="sec">
+  <div class="wrap authwrap">
+    <div class="center" style="margin-bottom:26px">
+      <span class="dotlabel"><span class="dot"></span>Sign in</span>
+      <h1 style="font-size:clamp(1.7rem,4vw,2.4rem)">Welcome back.</h1>
+      <p class="lead center">Choose how you are signing in, then enter your details.</p>
+    </div>
+    <form class="authcard" data-form="signin" novalidate>
+      <div class="roles">
+  <label class="role">
+    <input type="radio" name="role" value="patient" checked>
+    <span class="role-ic">&#9679;</span>
+    <span class="role-t">Patient</span>
+    <span class="role-d">Track symptoms, medicines and reports</span>
+  </label>
+  <label class="role">
+    <input type="radio" name="role" value="clinician">
+    <span class="role-ic">&#9678;</span>
+    <span class="role-t">Clinician</span>
+    <span class="role-d">Review your patient queue and cases</span>
+  </label>
+</div>
+      <div class="field">
+        <label for="sEmail">Email address</label>
+        <input class="inp" id="sEmail" name="email" type="text" data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="sPass">Password</label>
+        <div class="pw-wrap">
+          <input class="inp" id="sPass" name="password" type="password" data-v="password" data-label="Password" autocomplete="current-password">
+          <button class="pw-toggle" type="button" aria-label="Show password">Show</button>
+        </div>
+      </div>
+      <a class="forgot" href="reset-password.html">Forgotten your password?</a>
+      <div class="field">
+        <label class="check">
+          <input type="checkbox" data-required-check data-msg="Please tick “Remember me” to continue.">
+          <span>Remember me on this device</span>
+        </label>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+      <p style="text-align:center;margin:18px 0 0;font-size:.92rem;color:var(--slate)">
+        No account yet? <a href="signup.html">Create one</a>
+      </p>
+    </form>
+  </div>
+</section><section class="sec sec-mist"><div class="wrap"><div class="grid g3">
+      <div class="panel rv rv-u"><span class="dotlabel"><span class="dot"></span>Security</span>
+        <h3 style="font-size:1.05rem">Sessions expire</h3>
+        <p style="color:var(--slate);font-size:.92rem;margin:0">Signed-in sessions end after 30 days, or immediately when you log out on any device.</p></div>
+      <div class="panel rv rv-u" data-d="60"><span class="dotlabel"><span class="dot"></span>Trouble</span>
+        <h3 style="font-size:1.05rem">Locked out?</h3>
+        <p style="color:var(--slate);font-size:.92rem;margin:0">Five failed attempts pause sign-in for fifteen minutes. Reset your password rather than waiting.</p></div>
+      <div class="panel rv rv-u" data-d="120"><span class="dotlabel"><span class="dot"></span>Privacy</span>
+        <h3 style="font-size:1.05rem">Shared device?</h3>
+        <p style="color:var(--slate);font-size:.92rem;margin:0">Leave “remember me” unticked and log out when you finish. Health records should not sit in a shared browser.</p></div>
+    </div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

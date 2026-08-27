@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patient dashboard — Stackly Health</title>
+<meta name="description" content="Your medicines, vitals and appointments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <div class="hdr-act" style="margin-left:auto">
+      <span class="role-pill" id="rolePill">Patient</span>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-ghost" href="signin.html" id="logout">Log out</a>
+    </div>
+  </div>
+</header>
+<main>
+<div class="dash">
+  <nav class="side" aria-label="Dashboard">
+  <a class="on" href="dashboard-patient.html">Overview</a>
+  <a href="dash-appointments.html">Appointments</a>
+  <a href="dash-medicines.html">Medicines</a>
+  <a href="dash-vitals.html">Vitals</a>
+  <a href="records.html">Reports</a>
+  <a href="dash-circle.html">Care circle</a>
+  <a href="dash-billing.html">Billing</a>
+  <a href="dash-settings.html">Settings</a>
+</nav>
+  <div class="dash-main">
+    <div class="welcome">
+      <span class="dotlabel"><span class="dot"></span>Patient overview</span>
+      <h1>Good day, <span id="who">there</span>.</h1>
+      <p>Two doses logged, one due at 13:00, and your next appointment is on 28 August.</p>
+    </div>
+
+    <div class="grid g4" style="margin-bottom:26px">
+      <div class="panel"><span class="dotlabel"><span class="dot"></span>Adherence</span><div class="metric">92<small>% this month</small></div></div>
+      <div class="panel"><span class="dotlabel"><span class="dot"></span>Blood pressure</span><div class="metric">124/81<small>mmHg</small></div></div>
+      <div class="panel"><span class="dotlabel"><span class="dot dot-warn"></span>Fasting sugar</span><div class="metric">112<small>mg/dL</small></div></div>
+      <div class="panel"><span class="dotlabel"><span class="dot dot-idle"></span>Next refill</span><div class="metric">6<small>days away</small></div></div>
+    </div>
+
+    <div class="grid g2" style="margin-bottom:26px">
+      <div class="panel">
+        <span class="dotlabel"><span class="dot"></span>Today's medicines</span>
+        <h3>Schedule</h3>
+        <div style="display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--mist)">
+      <span class="dot"></span>
+      <div style="flex:1;min-width:0">
+        <strong style="display:block">Metformin 500 mg</strong>
+        <span style="color:var(--slate);font-size:.87rem">After breakfast</span>
+      </div>
+      <span style="font-family:var(--mono);font-size:.8rem;color:var(--slate)">08:00</span>
+      <span class="chip chip">Taken</span>
+    </div><div style="display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--mist)">
+      <span class="dot"></span>
+      <div style="flex:1;min-width:0">
+        <strong style="display:block">Amlodipine 5 mg</strong>
+        <span style="color:var(--slate);font-size:.87rem">With water</span>
+      </div>
+      <span style="font-family:var(--mono);font-size:.8rem;color:var(--slate)">08:00</span>
+      <span class="chip chip">Taken</span>
+    </div><div style="display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--mist)">
+      <span class="dot dot-warn"></span>
+      <div style="flex:1;min-width:0">
+        <strong style="display:block">Metformin 500 mg</strong>
+        <span style="color:var(--slate);font-size:.87rem">After lunch</span>
+      </div>
+      <span style="font-family:var(--mono);font-size:.8rem;color:var(--slate)">13:00</span>
+      <span class="chip chip-warn">Due now</span>
+    </div><div style="display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--mist)">
+      <span class="dot dot-idle"></span>
+      <div style="flex:1;min-width:0">
+        <strong style="display:block">Atorvastatin 10 mg</strong>
+        <span style="color:var(--slate);font-size:.87rem">Before bed</span>
+      </div>
+      <span style="font-family:var(--mono);font-size:.8rem;color:var(--slate)">22:00</span>
+      <span class="chip chip-idle">Scheduled</span>
+    </div>
+      </div>
+      <div class="panel">
+        <span class="dotlabel"><span class="dot"></span>Vitals trend</span>
+        <h3>Systolic BP, last 6 readings</h3>
+        <div class="chart" id="chart">
+          <div class="bar-col"><div class="bar" data-h="62"></div><span class="bar-l">Mar</span></div>
+          <div class="bar-col"><div class="bar" data-h="70"></div><span class="bar-l">Apr</span></div>
+          <div class="bar-col"><div class="bar" data-h="66"></div><span class="bar-l">May</span></div>
+          <div class="bar-col"><div class="bar" data-h="78"></div><span class="bar-l">Jun</span></div>
+          <div class="bar-col"><div class="bar" data-h="72"></div><span class="bar-l">Jul</span></div>
+          <div class="bar-col"><div class="bar" data-h="64"></div><span class="bar-l">Aug</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:26px">
+      <span class="dotlabel"><span class="dot"></span>Appointments</span>
+      <h3>Upcoming</h3>
+      <div class="tbl-wrap" style="border:0">
+        <table><thead><tr><th>With</th><th>Reason</th><th>When</th><th>Status</th></tr></thead>
+        <tbody><tr><td data-l="With"><strong>Dr Arun Krishnamoorthy</strong></td><td data-l="Reason">General medicine</td>
+      <td data-l="When">28 Aug, 10:30</td><td data-l="Status"><span class="chip chip">Confirmed</span></td></tr><tr><td data-l="With"><strong>Dr Nandhini Raghavan</strong></td><td data-l="Reason">Medication review</td>
+      <td data-l="When">04 Sep, 16:00</td><td data-l="Status"><span class="chip chip">Confirmed</span></td></tr><tr><td data-l="With"><strong>Salem Diagnostics</strong></td><td data-l="Reason">Fasting bloods</td>
+      <td data-l="When">11 Sep, 07:45</td><td data-l="Status"><span class="chip chip-warn">Awaiting slot</span></td></tr><tr><td data-l="With"><strong>Dr Vikram Shetty</strong></td><td data-l="Reason">Cardiology follow-up</td>
+      <td data-l="When">19 Sep, 11:15</td><td data-l="Status"><span class="chip chip-idle">Requested</span></td></tr></tbody></table>
+      </div>
+    </div>
+
+    <form class="panel" data-form="profile" novalidate>
+      <span class="dotlabel"><span class="dot"></span>Profile</span>
+      <h3>Update your details</h3>
+      <p class="helper">Keep these current so dosing bands and triage stay accurate.</p>
+      <div class="pair">
+        <div class="field">
+          <label for="pFirst">First name</label>
+          <input class="inp" id="pFirst" name="firstName" type="text" data-v="name" data-label="First name">
+        </div>
+        <div class="field">
+          <label for="pEmail">Email address</label>
+          <input class="inp" id="pEmail" name="email" type="text" data-v="email" data-label="Email" placeholder="name@example.com">
+        </div>
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="pPhone">Phone number</label>
+          <input class="inp" id="pPhone" name="phone" type="text" data-v="phone" data-label="Phone" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="pWeight">Weight (kg)</label>
+          <input class="inp" id="pWeight" name="weight" type="text" data-v="weight" data-label="Weight" inputmode="decimal">
+        </div>
+      </div>
+      <button class="btn btn-primary" type="submit">Save changes</button>
+    </form>
+
+    <div style="margin-top:26px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div>
+  </div>
+</div>
+</main>
+<footer class="ftr" style="padding:34px 0 22px">
+  <div class="wrap ftr-btm" style="margin-top:0;border-top:0;padding-top:0">
+    <span>&copy; 2026 Stackly Technologies Pvt Ltd. Not a substitute for professional medical advice.</span>
+    <nav>
+      <a href="privacy-policy.html">Privacy policy</a>
+      <a href="terms-conditions.html">Terms &amp; conditions</a>
+    </nav>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

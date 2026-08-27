@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account — Stackly Health</title>
+<meta name="description" content="Create a Stackly Health patient or clinician account.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="sec">
+  <div class="wrap authwrap">
+    <div class="center" style="margin-bottom:26px">
+      <span class="dotlabel"><span class="dot"></span>Create account</span>
+      <h1 style="font-size:clamp(1.7rem,4vw,2.4rem)">Set up your account.</h1>
+      <p class="lead center">Two minutes. You can add medicines and reports once you are in.</p>
+    </div>
+    <form class="authcard" data-form="signup" novalidate>
+      <div class="roles">
+  <label class="role">
+    <input type="radio" name="role" value="patient" checked>
+    <span class="role-ic">&#9679;</span>
+    <span class="role-t">Patient</span>
+    <span class="role-d">Track symptoms, medicines and reports</span>
+  </label>
+  <label class="role">
+    <input type="radio" name="role" value="clinician">
+    <span class="role-ic">&#9678;</span>
+    <span class="role-t">Clinician</span>
+    <span class="role-d">Review your patient queue and cases</span>
+  </label>
+</div>
+      <p class="helper">Your legal name, as it appears on your records.</p>
+      <div class="pair">
+        <div class="field">
+          <label for="uFirst">First name</label>
+          <input class="inp" id="uFirst" name="firstName" type="text" data-v="name" data-label="First name" autocomplete="given-name">
+        </div>
+        <div class="field">
+          <label for="uLast">Last name</label>
+          <input class="inp" id="uLast" name="lastName" type="text" data-v="name" data-label="Last name" autocomplete="family-name">
+        </div>
+      </div>
+      <p class="helper">We use these to reach you about your account.</p>
+      <div class="pair">
+        <div class="field">
+          <label for="uEmail">Email address</label>
+          <input class="inp" id="uEmail" name="email" type="text" data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="uPhone">Phone number</label>
+          <input class="inp" id="uPhone" name="phone" type="text" data-v="phone" data-label="Phone" inputmode="numeric" placeholder="10 digits" autocomplete="tel">
+        </div>
+      </div>
+      <p class="helper">Used to set safe dosing bands and age-appropriate triage.</p>
+      <div class="pair">
+        <div class="field">
+          <label for="uAge">Age</label>
+          <input class="inp" id="uAge" name="age" type="text" data-v="age" data-label="Age" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="uWeight">Weight (kg)</label>
+          <input class="inp" id="uWeight" name="weight" type="text" data-v="weight" data-label="Weight" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field">
+        <label for="uCity">Nearest city</label>
+        <select class="inp" id="uCity" name="city" data-v="select">
+          <option value="">Choose an option</option>
+          <option value="salem">Salem</option>
+          <option value="chennai">Chennai</option>
+          <option value="coimbatore">Coimbatore</option>
+          <option value="madurai">Madurai</option>
+          <option value="trichy">Tiruchirappalli</option>
+          <option value="bengaluru">Bengaluru</option>
+          <option value="hyderabad">Hyderabad</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="uPass">Password</label>
+        <div class="pw-wrap">
+          <input class="inp" id="uPass" name="password" type="password" data-v="password" data-label="Password" autocomplete="new-password">
+          <button class="pw-toggle" type="button" aria-label="Show password">Show</button>
+        </div>
+        <p class="helper" style="margin:8px 0 0">At least 8 characters, with an uppercase letter, a lowercase letter, a number and a symbol.</p>
+      </div>
+      <div class="field">
+        <label for="uPass2">Confirm password</label>
+        <div class="pw-wrap">
+          <input class="inp" id="uPass2" name="confirm" type="password" data-v="confirm" data-match="uPass" data-label="Confirm password" autocomplete="new-password">
+          <button class="pw-toggle" type="button" aria-label="Show password">Show</button>
+        </div>
+      </div>
+      <div class="field">
+        <label class="check">
+          <input type="checkbox" data-required-check data-msg="You must consent to health data processing before we can create your account.">
+          <span>I consent to health data processing as described in the <a href="security.html">privacy and security policy</a>.</span>
+        </label>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Create account</button>
+      <p style="text-align:center;margin:18px 0 0;font-size:.92rem;color:var(--slate)">
+        Already registered? <a href="signin.html">Sign in</a>
+      </p>
+    </form>
+  </div>
+</section><section class="sec sec-mist"><div class="wrap"><div class="grid g3">
+      <div class="panel rv rv-u"><span class="dotlabel"><span class="dot"></span>What we ask for</span>
+        <h3 style="font-size:1.05rem">And why</h3>
+        <p style="color:var(--slate);font-size:.92rem;margin:0">Age and weight set safe dosing bands and route you to the right triage path. Nothing here is optional decoration.</p></div>
+      <div class="panel rv rv-u" data-d="60"><span class="dotlabel"><span class="dot"></span>Consent</span>
+        <h3 style="font-size:1.05rem">Withdrawable, per purpose</h3>
+        <p style="color:var(--slate);font-size:.92rem;margin:0">Processing consent is required to run triage at all. Analytics consent is separate and switching it off changes nothing about the product.</p></div>
+      <div class="panel rv rv-u" data-d="120"><span class="dotlabel"><span class="dot"></span>Leaving</span>
+        <h3 style="font-size:1.05rem">Export or erase any time</h3>
+        <p style="color:var(--slate);font-size:.92rem;margin:0">Two taps in the app. Thirty days to complete, backups included, written confirmation to your email.</p></div>
+    </div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

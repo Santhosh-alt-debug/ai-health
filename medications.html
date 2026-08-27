@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medications — Stackly Health</title>
+<meta name="description" content="Medicine reminders, refill forecasting and interaction awareness.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+  <img src="logo-dark.webp" alt="Stackly Health">
+  <div class="splash-t">Loading Stackly Health</div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <button class="brand" data-splash aria-label="Stackly Health — go to home">
+  <img src="logo-light.webp" alt="Stackly Health">
+  <span class="brand-div"></span>
+  <span class="brand-sub">Health</span>
+</button>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="hdr-act">
+      <button class="icon-btn" type="button" aria-label="Search">&#9906;</button>
+      <button class="icon-btn" type="button" aria-label="Notifications">&#9737;</button>
+      <a class="btn btn-primary" href="signin.html">Sign in</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile"></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-media"><img src="hero-meds.webp" alt="Hand taking a capsule from a clear weekly pill organiser"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="dotlabel"><span class="dot"></span>Medications</span>
+      <h1>Reminders that stop when the course does.</h1>
+      <p class="lead">Set a course once. We handle the schedule, the refill warning, and the interaction check across everything you take.</p>
+      
+      
+    </div>
+  </div>
+</section><section class="sec">
+  <div class="wrap">
+    <span class="dotlabel rv rv-l"><span class="dot"></span>Today's schedule</span>
+    <h2 class="rv rv-l">A day, as the app shows it.</h2>
+    <div class="tbl-wrap rv rv-u" style="margin:22px 0 30px">
+      <table><thead><tr><th>Medicine</th><th>Schedule</th><th>Times</th><th>Status</th></tr></thead>
+      <tbody><tr>
+      <td data-l="Medicine"><strong>Metformin 500 mg</strong></td>
+      <td data-l="Schedule">Twice daily, after food</td><td data-l="Times">08:00, 20:00</td>
+      <td data-l="Status"><span class="chip chip">Taken</span></td></tr><tr>
+      <td data-l="Medicine"><strong>Amlodipine 5 mg</strong></td>
+      <td data-l="Schedule">Once daily, morning</td><td data-l="Times">08:00</td>
+      <td data-l="Status"><span class="chip chip">Taken</span></td></tr><tr>
+      <td data-l="Medicine"><strong>Atorvastatin 10 mg</strong></td>
+      <td data-l="Schedule">Once daily, night</td><td data-l="Times">22:00</td>
+      <td data-l="Status"><span class="chip chip-warn">Due</span></td></tr><tr>
+      <td data-l="Medicine"><strong>Vitamin D3 60k IU</strong></td>
+      <td data-l="Schedule">Weekly, Sunday</td><td data-l="Times">09:00</td>
+      <td data-l="Status"><span class="chip chip-idle">Scheduled</span></td></tr><tr>
+      <td data-l="Medicine"><strong>Pantoprazole 40 mg</strong></td>
+      <td data-l="Schedule">Once daily, before food</td><td data-l="Times">07:30</td>
+      <td data-l="Status"><span class="chip chip-alert">Missed</span></td></tr></tbody></table>
+    </div>
+    <div class="grid g3"><article class="card rv rv-s" data-d="60">
+      <span class="dotlabel"><span class="dot "></span>Medicines</span>
+      <div class="card-body"><h3>Dose reminders that adapt</h3><p>Set a course once. Reminders shift with your day, pause when you mark a dose taken late, and stop on the last day of the course rather than nagging on.</p></div>
+      
+    </article><article class="card rv rv-s" data-d="120">
+      <span class="dotlabel"><span class="dot "></span>Safety</span>
+      <div class="card-body"><h3>Interaction awareness</h3><p>Add everything you take, including ayurvedic and over-the-counter items. We flag pairs that commonly interact and tell you which combination to raise with your doctor.</p></div>
+      
+    </article><article class="card rv rv-s" data-d="120">
+      <span class="dotlabel"><span class="dot "></span>Refills</span>
+      <div class="card-body"><h3>Refill forecasting</h3><p>We count what is left from your course dates and remind you three days before a strip runs out — long enough to reach a pharmacy without rushing.</p></div>
+      
+    </article></div>
+    <div style="margin-top:30px"><div class="notice"><strong>Not a substitute for professional medical advice.</strong>
+Stackly Health provides general information and triage guidance. It does not diagnose, prescribe, or
+replace examination by a registered medical practitioner.</div></div>
+  </div>
+</section>
+
+<section class="sec sec-mist">
+  <div class="wrap split">
+    <div class="split-copy rv rv-l">
+      <span class="dotlabel"><span class="dot dot-warn"></span>Interaction checking</span>
+      <h2>Everything you take, including what you did not think to mention.</h2>
+      <p>Most interaction warnings are missed because patients do not think of ayurvedic preparations,
+      supplements or a neighbour's leftover strip as medicine. Our intake asks about all of them by name.</p>
+      <ul class="tick">
+        <li>Prescription, over-the-counter, ayurvedic and supplements in one list</li>
+        <li>Pairs flagged with the reason, not just a warning triangle</li>
+        <li>A printable list to hand your doctor or pharmacist</li>
+      </ul>
+      <a class="btn btn-primary" href="signup.html">Start a medicine list</a>
+    </div>
+    <div class="media ratio-4x3 rv rv-r">
+      <img src="band-bedside.webp" alt="Man resting in bed with a small robot assistant on the table beside him">
+    </div>
+  </div>
+</section><section class="sec sec-mist"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Adherence</span>
+    <h2>Why people miss doses, and what actually helps.</h2><p class="lead">Forgetting is only one reason, and it is not the most common one in our data. Reminders alone fix about a third of the problem.</p></div><div class="grid g2" style="align-items:start">
+      <div class="rv rv-l"><div class="rail"><div class="rail-item">
+      <span class="rail-t">38% of missed doses</span><h4>The schedule did not fit the day</h4><p>A tablet due at 08:00 with food, for someone who eats at 10:00 on a Sunday. Fixed by letting the schedule shift rather than nagging on a fixed clock.</p></div><div class="rail-item">
+      <span class="rail-t">24%</span><h4>The course ended and nobody said so</h4><p>Antibiotics finished on day five, reminders continuing to day ten, so the patient stops trusting reminders altogether. Fixed by ending on the last day of the course.</p></div><div class="rail-item">
+      <span class="rail-t">19%</span><h4>The strip ran out</h4><p>Not forgetfulness — supply. Fixed by counting from the course dates and warning three days before, which is enough time to reach a pharmacy.</p></div><div class="rail-item">
+      <span class="rail-t">12%</span><h4>Side effects nobody was told to expect</h4><p>The patient stops and does not mention it. Fixed by asking, on day three of a new medicine, whether anything feels different.</p></div><div class="rail-item">
+      <span class="rail-t">7%</span><h4>Genuine forgetting</h4><p>The part a plain reminder solves. It is the smallest slice, which is why a reminder app on its own does not move adherence much.</p></div></div></div>
+      <div class="rv rv-r">
+        <h3>Adherence data</h3><div class="spec"><div><span class="k">Median adherence, free plan</span><span class="v">74%</span></div><div><span class="k">Median adherence, Care plan</span><span class="v">91%</span></div><div><span class="k">Users on 5+ medicines</span><span class="v">31%</span></div><div><span class="k">Users on 9+ medicines</span><span class="v">8%</span></div><div><span class="k">Refill warnings sent monthly</span><span class="v">48,000</span></div><div><span class="k">Interaction flags raised monthly</span><span class="v">3,100</span></div></div>
+        <p class="pull">We built reminders first and adherence barely moved. It moved when we started
+        ending courses on the right day.<cite>Sr Meera Balasubramanian · Lead Clinical Nurse</cite></p>
+      </div>
+    </div></div></section><section class="sec"><div class="wrap"><div class="rv rv-l" style="margin-bottom:32px;max-width:70ch">
+    <span class="dotlabel"><span class="dot "></span>Interactions</span>
+    <h2>Categories people forget to mention.</h2></div><div class="defs"><div><h4>Ayurvedic and siddha preparations</h4><p>Ashwagandha, brahmi and guggulu all have documented interactions with common allopathic drugs. We hold 410 preparations and ask about them by name.</p></div><div><h4>Over-the-counter painkillers</h4><p>Ibuprofen with a blood thinner or an ACE inhibitor is a common and genuinely risky pairing that almost nobody thinks to report.</p></div><div><h4>Supplements and vitamins</h4><p>High-dose vitamin K against warfarin, calcium blocking thyroid absorption. Not drugs in the patient's mind, but drugs in the pharmacology.</p></div><div><h4>Someone else's prescription</h4><p>A strip from a family member for the same-sounding complaint. We ask directly, without judgement, because the alternative is not knowing.</p></div><div><h4>Anything stopped recently</h4><p>Some interactions persist for weeks after the last dose. We ask about the previous month, not just what is being taken today.</p></div><div><h4>Alcohol and tobacco</h4><p>Both change how several common medicines are metabolised. Recorded privately and never shown in the care circle view.</p></div></div><div style="margin-top:38px"><div class="ctaband rv rv-s">
+    <div><span class="dotlabel"><span class="dot"></span>Next step</span><h2>Build your medicine list in about five minutes.</h2><p>Photograph the strips or type the names. We match them, check the pairs, and produce a printable list for your next appointment.</p></div>
+    <div class="ctaband-act">
+      <a class="btn btn-onDark" href="signup.html">Create your account</a>
+      <a class="btn btn-outlineDark" href="pricing.html">See the plans</a>
+    </div>
+  </div></div>
+    <div style="margin-top:26px"><div class="notice notice-alert"><strong>In an emergency, call 108.</strong>
+For chest pain, breathing difficulty, heavy bleeding, seizure, or sudden weakness on one side,
+call the national ambulance service on 108 or go to your nearest emergency department now.</div></div></div></section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <button class="ftr-brand" data-splash aria-label="Stackly Health — go to home">
+          <span class="ftr-logo"><img src="logo-dark.webp" alt="Stackly Health"></span>
+          <span class="brand-div"></span>
+          <span class="brand-sub">Health</span>
+        </button>
+        <p class="ftr-blurb">Clinical-grade guidance software built in Salem, Tamil Nadu. We help people
+        understand their symptoms, keep to their medicines, and reach a real clinician sooner.</p>
+        <div class="socials">
+          <a href="social-linkedin.html" aria-label="LinkedIn">In</a>
+          <a href="social-x.html" aria-label="X">X</a>
+          <a href="social-youtube.html" aria-label="YouTube">Yt</a>
+          <a href="social-instagram.html" aria-label="Instagram">Ig</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="symptom-checker.html">Symptom checker</a></li>
+          <li><a href="medications.html">Medications</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly clinical digest</h4>
+        <p class="ftr-blurb">What changed in our triage models, written plainly. One email a month.</p>
+        <form data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="newsEmail" style="color:#fff">Email address</label>
+            <input class="news-inp" id="newsEmail" name="email" type="text"
+                   data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <span>&copy; 2026 Stackly Technologies Pvt Ltd, Salem. Not a substitute for professional medical advice.</span>
+      <nav>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="terms-conditions.html">Terms &amp; conditions</a>
+        <a href="cookie-policy.html">Cookies</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
